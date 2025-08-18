@@ -1,2 +1,2 @@
 # Biriyani
-Sample Website 
+Sample Website created only using HTML and CSS
