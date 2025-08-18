@@ -1,0 +1,25 @@
+body{
+    background-color: wheat;
+    padding: 20px;
+    
+    
+}
+main {
+    text-align: center;
+}
+ img {
+    border: 1px solid black;
+    height: 300px;
+    width: 30%;
+    
+    padding: 13px;
+}
+.btn{
+    background-color: purple;
+    color: azure;
+    padding: 5px;
+    height: 20px;
+    border-radius: 20px;
+    margin: 40px;
+    
+}
